@@ -11,6 +11,7 @@ Właściciel:
    1. Założenie konta pracownikowi
    2. Edycja danych placówki
    3. Dostęp do danych pracowników
+
 Pracownik
    1. Dodawanie placówek
    2. Przeglądanie zajęć w danych placówkach
@@ -19,6 +20,7 @@ Pracownik
 Pracownik wtedy odznacza dane osoby które przyszły i nie przyszły
    5. Przeglądanie użytkowników i ich profili
    6. Inwentaryzacja sprzętu dostępnego na siłowniach.
+
 Klient:
    1. Założenie konta
    2. Przeglądanie dostępnych siłowni (placówek)

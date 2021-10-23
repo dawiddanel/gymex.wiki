@@ -41,3 +41,7 @@ Tabelka Limits, które będzie sprawdzała czy można się zapisać na siłowni�
 Uznaje tez ze trzeba wykastrowac tabelke user do minimum, a potem zrobic rozroznienie na klienta/pracownika/trenera/wlasciciela.
 
 Robie to
+Klient bedzie miec dodatkowo: liste aktywnosci w ktorych bral udzial, informacje o karnecie
+Pracownik ma dodatkowo: nic
+Trener ma dodatkowo: liste aktywnosci w ktorych jest wpisany jako trener
+Wlasciciel ma dodatkowo: nic

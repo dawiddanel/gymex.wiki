@@ -1,0 +1,1 @@
+Dodaje wstępne kontrolery i metody domenowe, będzie to kontynuowane przez następne sesje
